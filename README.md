@@ -1,6 +1,7 @@
 # Universal IP Camera Viewer 2.3.3
 
-
+![](https://github.com/Bibosiandre/Univeral_IP_camera_viewer/blob/main/demo/1.JPG)
+![](https://github.com/Bibosiandre/Univeral_IP_camera_viewer/blob/main/demo/4.JPG)
 **Простой просмотрщик IP-камер на Windows без VLC и устаревших ActiveX/Flash-плагинов.**
 
 Поддерживает RTSP/ONVIF/HTTP/MJPEG/JPEG с помощью Python, PySide6 и PyAV/FFmpeg. Основной сценарий: **введите IP → Подключить → при необходимости введите логин/пароль → смотрите видео**. Для конкретных камер нужны разрешения сети, поддерживаемый видеопоток и корректная авторизация. Это не видеорегистратор.
